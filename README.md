@@ -1,4 +1,4 @@
-# Mood Tracker Application
+# Daily Mood Tracker Application
 
 A Python CLI application that achieves the following objective:
 _"Create an application to record and track mood.
